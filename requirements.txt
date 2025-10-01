@@ -1,0 +1,8 @@
+pandas
+networkx
+numpy
+scipy
+rdkit-pypi
+scikit-learn
+xgboost
+multiprocessing_on_dill
